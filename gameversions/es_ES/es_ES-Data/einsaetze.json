@@ -3305,8 +3305,8 @@
     "chances": {},
     "additional": {
       "filter_id": "firehouse_missions",
-      "date_start": "2025-10-17T09:00:00Z",
-      "date_end": "2025-10-31T23:59:59+01:00"
+      "date_start": "2026-10-16T09:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 0,
@@ -3339,8 +3339,8 @@
     "chances": {},
     "additional": {
       "filter_id": "firehouse_missions",
-      "date_start": "2025-10-17T09:00:00Z",
-      "date_end": "2025-10-31T23:59:59+01:00"
+      "date_start": "2026-10-16T09:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 0,
@@ -3380,8 +3380,8 @@
     "additional": {
       "possible_patient": 1,
       "filter_id": "firehouse_missions",
-      "date_start": "2025-10-17T09:00:00Z",
-      "date_end": "2025-10-31T23:59:59+01:00",
+      "date_start": "2026-10-16T09:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00",
       "patient_specialization_ids": [
         5
       ],
@@ -3427,8 +3427,8 @@
     "additional": {
       "possible_patient": 1,
       "filter_id": "firehouse_missions",
-      "date_start": "2025-10-17T09:00:00Z",
-      "date_end": "2025-10-31T23:59:59+01:00",
+      "date_start": "2026-10-16T09:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00",
       "patient_specialization_ids": [
         4
       ],
@@ -3471,8 +3471,8 @@
       "possible_patient": 1,
       "possible_patient_min": 1,
       "filter_id": "ambulance_station_missions",
-      "date_start": "2025-10-17T09:00:00Z",
-      "date_end": "2025-10-31T23:59:59+01:00",
+      "date_start": "2026-10-16T09:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00",
       "patient_specialization_ids": [
         5
       ],
@@ -3510,8 +3510,8 @@
     "chances": {},
     "additional": {
       "filter_id": "police_station_missions",
-      "date_start": "2025-10-17T09:00:00Z",
-      "date_end": "2025-10-31T23:59:59+01:00"
+      "date_start": "2026-10-16T09:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 6,
@@ -3542,8 +3542,8 @@
     "chances": {},
     "additional": {
       "filter_id": "police_station_missions",
-      "date_start": "2025-10-17T09:00:00Z",
-      "date_end": "2025-10-31T23:59:59+01:00"
+      "date_start": "2026-10-16T09:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 6,
@@ -3574,8 +3574,8 @@
     "chances": {},
     "additional": {
       "filter_id": "police_station_missions",
-      "date_start": "2025-10-17T09:00:00Z",
-      "date_end": "2025-10-31T23:59:59+01:00"
+      "date_start": "2026-10-16T09:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 6,
@@ -3606,8 +3606,8 @@
     "chances": {},
     "additional": {
       "filter_id": "police_station_missions",
-      "date_start": "2025-10-17T09:00:00Z",
-      "date_end": "2025-10-31T23:59:59+01:00"
+      "date_start": "2026-10-16T09:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 6,
@@ -3716,139 +3716,6 @@
     ]
   },
   {
-    "id": "86",
-    "name": "Robo en el mercado navideño",
-    "place": "Mercado navideño",
-    "place_array": [
-      "Mercado navideño"
-    ],
-    "average_credits": 300,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "police_cars": 1
-    },
-    "chances": {},
-    "additional": {
-      "filter_id": "police_station_missions",
-      "allow_without_poi": true,
-      "date_start": "2025-12-01T10:00:00Z",
-      "date_end": "2025-12-26T23:59:59+01:00"
-    },
-    "prerequisites": {
-      "main_building": 6,
-      "police_stations": 2
-    },
-    "overlay_index": null,
-    "base_mission_id": 86,
-    "additive_overlays": "",
-    "mission_categories": [
-      "fire",
-      "urban",
-      "rural"
-    ]
-  },
-  {
-    "id": "87",
-    "name": "Puesto del mercado de Navidad en llamas",
-    "place": "Mercado navideño",
-    "place_array": [
-      "Mercado navideño"
-    ],
-    "average_credits": 610,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "firetrucks": 1
-    },
-    "chances": {
-      "patient_transport": 30,
-      "patient_critical_care": 5
-    },
-    "additional": {
-      "possible_patient": 1,
-      "filter_id": "firehouse_missions",
-      "allow_without_poi": true,
-      "date_start": "2025-12-01T10:00:00Z",
-      "date_end": "2025-12-26T23:59:59+01:00",
-      "patient_specialization_ids": [
-        0
-      ],
-      "patient_specialization_captions": [
-        "Medicina interna general"
-      ],
-      "patient_specializations": "Medicina interna general"
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "fire_stations": 2
-    },
-    "overlay_index": null,
-    "base_mission_id": 87,
-    "additive_overlays": "",
-    "mission_categories": [
-      "fire",
-      "urban",
-      "rural"
-    ]
-  },
-  {
-    "id": "88",
-    "name": "Incendio en el mercado navideño",
-    "place": "Mercado navideño",
-    "place_array": [
-      "Mercado navideño"
-    ],
-    "average_credits": 310,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "firetrucks": 1
-    },
-    "chances": {
-      "patient_transport": 30,
-      "patient_critical_care": 5
-    },
-    "additional": {
-      "possible_patient": 1,
-      "filter_id": "firehouse_missions",
-      "allow_without_poi": true,
-      "date_start": "2025-12-01T10:00:00Z",
-      "date_end": "2025-12-26T23:59:59+01:00",
-      "patient_specialization_ids": [
-        0
-      ],
-      "patient_specialization_captions": [
-        "Medicina interna general"
-      ],
-      "patient_specializations": "Medicina interna general"
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "fire_stations": 1
-    },
-    "overlay_index": null,
-    "base_mission_id": 88,
-    "additive_overlays": "",
-    "mission_categories": [
-      "fire",
-      "urban",
-      "rural"
-    ]
-  },
-  {
     "id": "89",
     "name": "Accidente de tráfico debido a hielo",
     "place": "",
@@ -3887,122 +3754,6 @@
     },
     "overlay_index": null,
     "base_mission_id": 89,
-    "additive_overlays": "",
-    "mission_categories": [
-      "fire",
-      "urban",
-      "rural"
-    ]
-  },
-  {
-    "id": "90",
-    "name": "Árbol de navidad en llamas",
-    "place": "",
-    "place_array": [],
-    "average_credits": 870,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "firetrucks": 1
-    },
-    "chances": {},
-    "additional": {
-      "filter_id": "firehouse_missions",
-      "date_start": "2025-12-01T10:00:00Z",
-      "date_end": "2025-12-26T23:59:59+01:00"
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "fire_stations": 6
-    },
-    "overlay_index": null,
-    "base_mission_id": 90,
-    "additive_overlays": "",
-    "mission_categories": [
-      "fire",
-      "urban",
-      "rural"
-    ]
-  },
-  {
-    "id": "91",
-    "name": "Corona de Adviento en llamas",
-    "place": "",
-    "place_array": [],
-    "average_credits": 800,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "firetrucks": 1
-    },
-    "chances": {},
-    "additional": {
-      "filter_id": "firehouse_missions",
-      "date_start": "2025-12-01T10:00:00Z",
-      "date_end": "2025-12-26T23:59:59+01:00"
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "fire_stations": 5
-    },
-    "overlay_index": null,
-    "base_mission_id": 91,
-    "additive_overlays": "",
-    "mission_categories": [
-      "fire",
-      "urban",
-      "rural"
-    ]
-  },
-  {
-    "id": "92",
-    "name": "Pelea en mercado navideño",
-    "place": "Mercado navideño",
-    "place_array": [
-      "Mercado navideño"
-    ],
-    "average_credits": 600,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "police_cars": 2
-    },
-    "chances": {
-      "patient_transport": 30,
-      "patient_critical_care": 5
-    },
-    "additional": {
-      "possible_patient": 2,
-      "filter_id": "police_station_missions",
-      "allow_without_poi": true,
-      "date_start": "2025-12-01T10:00:00Z",
-      "date_end": "2025-12-26T23:59:59+01:00",
-      "patient_specialization_ids": [
-        4
-      ],
-      "patient_specialization_captions": [
-        "Traumatología"
-      ],
-      "patient_specializations": "Traumatología"
-    },
-    "prerequisites": {
-      "main_building": 6,
-      "police_stations": 2
-    },
-    "overlay_index": null,
-    "base_mission_id": 92,
     "additive_overlays": "",
     "mission_categories": [
       "fire",
@@ -8725,6 +8476,7 @@
     "base_mission_id": 191,
     "additive_overlays": "",
     "mission_categories": [
+      "ambulance",
       "fire",
       "rural"
     ]
@@ -8782,8 +8534,8 @@
     "chances": {},
     "additional": {
       "filter_id": "firehouse_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00"
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 0,
@@ -8817,8 +8569,8 @@
     "chances": {},
     "additional": {
       "filter_id": "firehouse_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00"
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 0,
@@ -8851,8 +8603,8 @@
     "chances": {},
     "additional": {
       "filter_id": "firehouse_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00"
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 0,
@@ -8887,8 +8639,8 @@
     "chances": {},
     "additional": {
       "filter_id": "firehouse_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00"
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 0,
@@ -8921,8 +8673,8 @@
     "chances": {},
     "additional": {
       "filter_id": "police_station_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00"
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 6,
@@ -8953,8 +8705,8 @@
     "chances": {},
     "additional": {
       "filter_id": "police_station_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00"
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 6,
@@ -8986,8 +8738,8 @@
     "additional": {
       "max_possible_prisoners": 1,
       "filter_id": "police_station_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00"
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 6,
@@ -9020,8 +8772,8 @@
       "min_possible_prisoners": 1,
       "max_possible_prisoners": 3,
       "filter_id": "police_station_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00"
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 6,
@@ -9054,8 +8806,8 @@
       "min_possible_prisoners": 2,
       "max_possible_prisoners": 4,
       "filter_id": "police_station_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00"
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 6,
@@ -9089,8 +8841,8 @@
       "possible_patient": 1,
       "possible_patient_min": 1,
       "filter_id": "ambulance_station_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00",
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00",
       "patient_specialization_ids": [
         0
       ],
@@ -9131,8 +8883,8 @@
       "possible_patient": 1,
       "possible_patient_min": 1,
       "filter_id": "ambulance_station_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00",
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00",
       "patient_specialization_ids": [
         0
       ],
@@ -9173,8 +8925,8 @@
       "possible_patient": 5,
       "possible_patient_min": 1,
       "filter_id": "ambulance_station_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00",
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00",
       "patient_specialization_ids": [
         4
       ],
@@ -9215,8 +8967,8 @@
       "possible_patient": 2,
       "possible_patient_min": 1,
       "filter_id": "ambulance_station_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00",
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00",
       "patient_specialization_ids": [
         4
       ],
@@ -9257,8 +9009,8 @@
       "possible_patient": 1,
       "possible_patient_min": 1,
       "filter_id": "ambulance_station_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00",
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00",
       "patient_specialization_ids": [
         8
       ],
@@ -9304,8 +9056,8 @@
       "duration": 1200,
       "guard_mission": true,
       "filter_id": "police_station_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00"
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 6,
@@ -9344,8 +9096,8 @@
       "duration": 600,
       "guard_mission": true,
       "filter_id": "police_station_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00"
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 6,
@@ -9384,8 +9136,8 @@
       "possible_patient": 18,
       "possible_patient_min": 2,
       "filter_id": "police_station_missions",
-      "date_start": "2025-10-30T10:00:00Z",
-      "date_end": "2025-11-02T23:59:59+01:00",
+      "date_start": "2026-10-29T10:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00",
       "patient_specialization_ids": [
         1
       ],
@@ -14653,7 +14405,7 @@
       "possible_patient_min": 1,
       "filter_id": "ambulance_station_missions",
       "date_start": "2026-09-18T09:00:00Z",
-      "date_end": "2026-11-20T23:59:59+01:00",
+      "date_end": "2026-12-04T23:59:59+01:00",
       "patient_specialization_ids": [
         1
       ],
@@ -14699,7 +14451,7 @@
       "possible_patient_min": 1,
       "filter_id": "firehouse_missions",
       "date_start": "2026-09-18T09:00:00Z",
-      "date_end": "2026-11-20T23:59:59+01:00",
+      "date_end": "2026-12-04T23:59:59+01:00",
       "patient_specialization_ids": [
         4
       ],
@@ -14744,7 +14496,7 @@
       "possible_patient_min": 1,
       "filter_id": "ambulance_station_missions",
       "date_start": "2026-09-18T09:00:00Z",
-      "date_end": "2026-11-20T23:59:59+01:00",
+      "date_end": "2026-12-04T23:59:59+01:00",
       "patient_specialization_ids": [
         4
       ],
@@ -14787,7 +14539,7 @@
       "possible_patient_min": 1,
       "filter_id": "police_station_missions",
       "date_start": "2026-09-18T09:00:00Z",
-      "date_end": "2026-11-20T23:59:59+01:00",
+      "date_end": "2026-12-04T23:59:59+01:00",
       "patient_specialization_ids": [
         1
       ],
@@ -14828,7 +14580,7 @@
     "additional": {
       "filter_id": "firehouse_missions",
       "date_start": "2026-09-18T09:00:00Z",
-      "date_end": "2026-11-20T23:59:59+01:00"
+      "date_end": "2026-12-04T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 0,
@@ -14867,7 +14619,7 @@
       "filter_id": "firehouse_missions",
       "pump_water_amount": 30000,
       "date_start": "2026-09-18T09:00:00Z",
-      "date_end": "2026-11-20T23:59:59+01:00"
+      "date_end": "2026-12-04T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 0,
@@ -14908,7 +14660,7 @@
       "possible_patient_min": 1,
       "filter_id": "ambulance_station_missions",
       "date_start": "2026-09-18T09:00:00Z",
-      "date_end": "2026-11-20T23:59:59+01:00",
+      "date_end": "2026-12-04T23:59:59+01:00",
       "patient_specialization_ids": [
         0
       ],
@@ -14952,7 +14704,7 @@
       "possible_patient": 2,
       "filter_id": "firehouse_missions",
       "date_start": "2026-09-18T09:00:00Z",
-      "date_end": "2026-11-20T23:59:59+01:00",
+      "date_end": "2026-12-04T23:59:59+01:00",
       "patient_specialization_ids": [
         4
       ],
@@ -15000,7 +14752,7 @@
       "possible_patient": 1,
       "filter_id": "firehouse_missions",
       "date_start": "2026-09-18T09:00:00Z",
-      "date_end": "2026-11-20T23:59:59+01:00",
+      "date_end": "2026-12-04T23:59:59+01:00",
       "patient_specialization_ids": [
         4
       ],
@@ -15043,7 +14795,7 @@
     "additional": {
       "filter_id": "firehouse_missions",
       "date_start": "2026-09-18T09:00:00Z",
-      "date_end": "2026-11-20T23:59:59+01:00"
+      "date_end": "2026-12-04T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 0,
@@ -19318,136 +19070,6 @@
     "mission_categories": [
       "fire",
       "urban"
-    ]
-  },
-  {
-    "id": "429",
-    "name": "La decoración navideña se incendia",
-    "place": "",
-    "place_array": [],
-    "average_credits": 300,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "firetrucks": 2
-    },
-    "chances": {},
-    "additional": {
-      "filter_id": "firehouse_missions",
-      "date_start": "2025-12-01T10:00:00Z",
-      "date_end": "2025-12-26T23:59:59+01:00"
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "fire_stations": 1
-    },
-    "overlay_index": null,
-    "base_mission_id": 429,
-    "additive_overlays": "",
-    "mission_categories": [
-      "fire",
-      "urban",
-      "rural"
-    ]
-  },
-  {
-    "id": "430",
-    "name": "El trineo de Santa Claus bloquea la carretera",
-    "place": "",
-    "place_array": [],
-    "average_credits": 300,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "police_cars": 2
-    },
-    "chances": {},
-    "additional": {
-      "filter_id": "police_station_missions",
-      "date_start": "2025-12-01T10:00:00Z",
-      "date_end": "2025-12-26T23:59:59+01:00"
-    },
-    "prerequisites": {
-      "main_building": 6,
-      "police_stations": 2
-    },
-    "overlay_index": null,
-    "base_mission_id": 430,
-    "additive_overlays": "",
-    "mission_categories": [
-      "police"
-    ]
-  },
-  {
-    "id": "431",
-    "name": "Robo del árbol de Navidad",
-    "place": "",
-    "place_array": [],
-    "average_credits": 300,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "police_cars": 3
-    },
-    "chances": {},
-    "additional": {
-      "filter_id": "police_station_missions",
-      "date_start": "2025-12-01T10:00:00Z",
-      "date_end": "2025-12-26T23:59:59+01:00"
-    },
-    "prerequisites": {
-      "main_building": 6,
-      "police_stations": 2
-    },
-    "overlay_index": null,
-    "base_mission_id": 431,
-    "additive_overlays": "",
-    "mission_categories": [
-      "police"
-    ]
-  },
-  {
-    "id": "432",
-    "name": "Robo de regalos de Navidad en un centro comercial",
-    "place": "",
-    "place_array": [],
-    "average_credits": 300,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "police_cars": 2
-    },
-    "chances": {},
-    "additional": {
-      "filter_id": "police_station_missions",
-      "date_start": "2025-12-01T10:00:00Z",
-      "date_end": "2025-12-26T23:59:59+01:00"
-    },
-    "prerequisites": {
-      "main_building": 6,
-      "police_stations": 1
-    },
-    "overlay_index": null,
-    "base_mission_id": 432,
-    "additive_overlays": "",
-    "mission_categories": [
-      "police"
     ]
   },
   {
@@ -24449,74 +24071,6 @@
     ]
   },
   {
-    "id": "528",
-    "name": "Arco navideño en llamas",
-    "place": "",
-    "place_array": [],
-    "average_credits": 900,
-    "generated_by": "",
-    "icons": [
-      "/images/fire_gruen.png",
-      "/images/fire_gelb.png",
-      "/images/fire_rot.png"
-    ],
-    "requirements": {
-      "firetrucks": 1
-    },
-    "chances": {},
-    "additional": {
-      "filter_id": "firehouse_missions",
-      "date_start": "2025-12-01T10:00:00Z",
-      "date_end": "2025-12-26T23:59:59+01:00"
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "fire_stations": 1
-    },
-    "overlay_index": null,
-    "base_mission_id": 528,
-    "additive_overlays": "",
-    "mission_categories": [
-      "fire",
-      "urban",
-      "rural"
-    ]
-  },
-  {
-    "id": "529",
-    "name": "Robo de regalos de Navidad",
-    "place": "",
-    "place_array": [],
-    "average_credits": 1000,
-    "generated_by": "",
-    "icons": [
-      "/images/zoom_gruen.png",
-      "/images/zoom_gelb.png",
-      "/images/zoom_rot.png"
-    ],
-    "requirements": {
-      "police_cars": 2
-    },
-    "chances": {},
-    "additional": {
-      "min_possible_prisoners": 1,
-      "max_possible_prisoners": 2,
-      "filter_id": "police_station_missions",
-      "date_start": "2025-12-01T10:00:00Z",
-      "date_end": "2025-12-26T23:59:59+01:00"
-    },
-    "prerequisites": {
-      "main_building": 6,
-      "police_stations": 2
-    },
-    "overlay_index": null,
-    "base_mission_id": 529,
-    "additive_overlays": "",
-    "mission_categories": [
-      "police"
-    ]
-  },
-  {
     "id": "530",
     "name": "Un perro se escapa del refugio",
     "place": "",
@@ -24544,88 +24098,6 @@
     "additive_overlays": "",
     "mission_categories": [
       "police"
-    ]
-  },
-  {
-    "id": "531",
-    "name": "Papá Noel atascado en la chimenea",
-    "place": "",
-    "place_array": [],
-    "average_credits": 1500,
-    "generated_by": "",
-    "icons": [
-      "/images/climbing_gruen.png",
-      "/images/climbing_gelb.png",
-      "/images/climbing_rot.png"
-    ],
-    "requirements": {
-      "platform_trucks": 1,
-      "heavy_rescue_vehicles": 1,
-      "firetrucks": 1
-    },
-    "chances": {
-      "patient_transport": 80
-    },
-    "additional": {
-      "possible_patient": 1,
-      "possible_patient_min": 1,
-      "filter_id": "firehouse_missions",
-      "date_start": "2025-12-01T10:00:00Z",
-      "date_end": "2025-12-26T23:59:59+01:00",
-      "patient_specialization_ids": [
-        0
-      ],
-      "patient_specialization_captions": [
-        "Medicina interna general"
-      ],
-      "patient_specializations": "Medicina interna general"
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "rescue_stations": 1,
-      "fire_stations": 3
-    },
-    "overlay_index": null,
-    "base_mission_id": 531,
-    "additive_overlays": "",
-    "mission_categories": [
-      "fire",
-      "urban",
-      "rural"
-    ]
-  },
-  {
-    "id": "532",
-    "name": "Caída de un adorno navideño en la vía pública",
-    "place": "",
-    "place_array": [],
-    "average_credits": 600,
-    "generated_by": "",
-    "icons": [
-      "/images/sawmill_gruen.png",
-      "/images/sawmill_gelb.png",
-      "/images/sawmill_rot.png"
-    ],
-    "requirements": {
-      "firetrucks": 1
-    },
-    "chances": {},
-    "additional": {
-      "filter_id": "firehouse_missions",
-      "date_start": "2025-12-01T10:00:00Z",
-      "date_end": "2025-12-26T23:59:59+01:00"
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "fire_stations": 1
-    },
-    "overlay_index": null,
-    "base_mission_id": 532,
-    "additive_overlays": "",
-    "mission_categories": [
-      "fire",
-      "urban",
-      "rural"
     ]
   },
   {
@@ -30431,8 +29903,8 @@
       "possible_patient": 3,
       "possible_patient_min": 1,
       "filter_id": "firehouse_missions",
-      "date_start": "2025-10-17T09:00:00Z",
-      "date_end": "2025-10-31T23:59:59+01:00",
+      "date_start": "2026-10-16T09:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00",
       "patient_specialization_ids": [
         0
       ],
@@ -30481,8 +29953,8 @@
     },
     "additional": {
       "filter_id": "firehouse_missions",
-      "date_start": "2025-10-17T09:00:00Z",
-      "date_end": "2025-10-31T23:59:59+01:00"
+      "date_start": "2026-10-16T09:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00"
     },
     "prerequisites": {
       "main_building": 0,
@@ -30521,8 +29993,8 @@
       "possible_patient_min": 5,
       "max_possible_prisoners": 20,
       "filter_id": "police_station_missions",
-      "date_start": "2025-10-20T10:00:00Z",
-      "date_end": "2025-10-31T23:59:59+01:00",
+      "date_start": "2026-10-16T09:00:00Z",
+      "date_end": "2026-11-01T23:59:59+01:00",
       "patient_specialization_ids": [
         0
       ],
@@ -31113,186 +30585,6 @@
     "additive_overlays": "",
     "mission_categories": [
       "mountain"
-    ]
-  },
-  {
-    "id": "678",
-    "name": "Pelea por concurso de suéter navideño feo",
-    "place": "",
-    "place_array": [],
-    "average_credits": 1800,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "police_cars": 3
-    },
-    "chances": {
-      "patient_transport": 60
-    },
-    "additional": {
-      "possible_patient": 3,
-      "possible_patient_min": 0,
-      "min_possible_prisoners": 0,
-      "max_possible_prisoners": 2,
-      "filter_id": "police_station_missions",
-      "date_start": "2025-12-08T10:00:00+01:00",
-      "date_end": "2025-12-26T23:59:59+01:00",
-      "patient_specialization_ids": [
-        0
-      ],
-      "patient_specialization_captions": [
-        "Medicina interna general"
-      ],
-      "patient_specializations": "Medicina interna general"
-    },
-    "prerequisites": {
-      "main_building": 6,
-      "rescue_stations": 2,
-      "police_stations": 3
-    },
-    "overlay_index": null,
-    "base_mission_id": 678,
-    "additive_overlays": "",
-    "mission_categories": [
-      "police"
-    ]
-  },
-  {
-    "id": "679",
-    "name": "Incendio en casa de jengibre",
-    "place": "",
-    "place_array": [],
-    "average_credits": 3200,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "battalion_chief_vehicles": 1,
-      "firetrucks": 5,
-      "police_cars": 4
-    },
-    "chances": {
-      "patient_transport": 25
-    },
-    "additional": {
-      "possible_patient": 3,
-      "possible_patient_min": 0,
-      "filter_id": "firehouse_missions",
-      "date_start": "2025-12-08T10:00:00+01:00",
-      "date_end": "2025-12-26T23:59:59+01:00",
-      "patient_specialization_ids": [
-        0
-      ],
-      "patient_specialization_captions": [
-        "Medicina interna general"
-      ],
-      "patient_specializations": "Medicina interna general"
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "rescue_stations": 3,
-      "police_stations": 4,
-      "fire_stations": 7
-    },
-    "overlay_index": null,
-    "base_mission_id": 679,
-    "additive_overlays": "",
-    "mission_categories": [
-      "fire",
-      "urban",
-      "rural"
-    ]
-  },
-  {
-    "id": "680",
-    "name": "Peatón atropellado por un reno",
-    "place": "",
-    "place_array": [],
-    "average_credits": 1600,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "battalion_chief_vehicles": 1,
-      "heavy_rescue_vehicles": 1,
-      "police_cars": 1
-    },
-    "chances": {
-      "patient_transport": 85
-    },
-    "additional": {
-      "possible_patient": 1,
-      "possible_patient_min": 1,
-      "filter_id": "firehouse_missions",
-      "date_start": "2025-12-22T10:00:00+01:00",
-      "date_end": "2025-12-26T23:59:59+01:00",
-      "patient_specialization_ids": [
-        4
-      ],
-      "patient_specialization_captions": [
-        "Traumatología"
-      ],
-      "patient_specializations": "Traumatología"
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "rescue_stations": 5,
-      "police_stations": 1,
-      "fire_stations": 6
-    },
-    "overlay_index": null,
-    "base_mission_id": 680,
-    "additive_overlays": "",
-    "mission_categories": [
-      "fire",
-      "urban",
-      "rural"
-    ]
-  },
-  {
-    "id": "681",
-    "name": "Duendes protestando",
-    "place": "",
-    "place_array": [],
-    "average_credits": 2300,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "riot_police": 2,
-      "police_cars": 3
-    },
-    "chances": {},
-    "additional": {
-      "max_possible_prisoners": 4,
-      "swat_personnel": 2,
-      "filter_id": "police_station_missions",
-      "date_start": "2025-12-22T10:00:00+01:00",
-      "date_end": "2025-12-26T23:59:59+01:00"
-    },
-    "prerequisites": {
-      "main_building": 6,
-      "police_stations": 7,
-      "riot_police": 1
-    },
-    "overlay_index": null,
-    "base_mission_id": 681,
-    "additive_overlays": "",
-    "mission_categories": [
-      "police"
     ]
   },
   {
@@ -33879,7 +33171,6 @@
       "possible_patient_min": 1,
       "filter_id": "ambulance_station_missions",
       "allow_ktw_instead_of_rtw": true,
-      "patient_at_end_of_mission": true,
       "patient_specialization_ids": [
         0
       ],
@@ -33921,7 +33212,6 @@
       "possible_patient_min": 1,
       "filter_id": "ambulance_station_missions",
       "allow_ktw_instead_of_rtw": true,
-      "patient_at_end_of_mission": true,
       "patient_specialization_ids": [
         0
       ],
@@ -33966,7 +33256,6 @@
       "max_possible_prisoners": 15,
       "filter_id": "police_station_missions",
       "allow_ktw_instead_of_rtw": true,
-      "patient_at_end_of_mission": true,
       "patient_specialization_ids": [
         0
       ],
@@ -33985,6 +33274,277 @@
     "additive_overlays": "",
     "mission_categories": [
       "police"
+    ]
+  },
+  {
+    "id": "739",
+    "name": "Quemadura causada por trabajos de soldadura",
+    "place": "",
+    "place_array": [],
+    "average_credits": null,
+    "generated_by": "",
+    "icons": [
+      "/images/medicalstore_gruen.png",
+      "/images/medicalstore_gelb.png",
+      "/images/medicalstore_rot.png"
+    ],
+    "requirements": {},
+    "chances": {
+      "patient_transport": 60
+    },
+    "additional": {
+      "possible_patient": 1,
+      "possible_patient_min": 1,
+      "filter_id": "ambulance_station_missions",
+      "patient_specialization_ids": [
+        1
+      ],
+      "patient_specialization_captions": [
+        "Cirugía general"
+      ],
+      "patient_specializations": "Cirugía general"
+    },
+    "prerequisites": {
+      "main_building": 2,
+      "rescue_stations": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 739,
+    "additive_overlays": "",
+    "mission_categories": [
+      "ambulance"
+    ]
+  },
+  {
+    "id": "740",
+    "name": "Persona atrapada bajo una estructura de construcción",
+    "place": "",
+    "place_array": [],
+    "average_credits": 500,
+    "generated_by": "",
+    "icons": [
+      "/images/fire_gruen.png",
+      "/images/fire_gelb.png",
+      "/images/fire_rot.png"
+    ],
+    "requirements": {
+      "heavy_rescue_vehicles": 1,
+      "firetrucks": 1
+    },
+    "chances": {},
+    "additional": {
+      "filter_id": "firehouse_missions"
+    },
+    "prerequisites": {
+      "main_building": 0,
+      "fire_stations": 4
+    },
+    "overlay_index": null,
+    "base_mission_id": 740,
+    "additive_overlays": "",
+    "mission_categories": [
+      "fire",
+      "rural",
+      "urban"
+    ]
+  },
+  {
+    "id": "741",
+    "name": "Persecución de un coche robado",
+    "place": "",
+    "place_array": [],
+    "average_credits": 2810,
+    "generated_by": "",
+    "icons": [
+      "/images/theft_gruen.png",
+      "/images/theft_gelb.png",
+      "/images/theft_rot.png"
+    ],
+    "requirements": {
+      "police_cars": 4
+    },
+    "chances": {},
+    "additional": {
+      "min_possible_prisoners": 1,
+      "max_possible_prisoners": 2,
+      "filter_id": "police_station_missions"
+    },
+    "prerequisites": {
+      "main_building": 6,
+      "police_stations": 5
+    },
+    "overlay_index": null,
+    "base_mission_id": 741,
+    "additive_overlays": "",
+    "mission_categories": [
+      "police"
+    ]
+  },
+  {
+    "id": "742",
+    "name": "Astilla en el ojo",
+    "place": "",
+    "place_array": [],
+    "average_credits": null,
+    "generated_by": "",
+    "icons": [
+      "/images/medicalstore_gruen.png",
+      "/images/medicalstore_gelb.png",
+      "/images/medicalstore_rot.png"
+    ],
+    "requirements": {},
+    "chances": {
+      "patient_transport": 90
+    },
+    "additional": {
+      "possible_patient": 1,
+      "possible_patient_min": 1,
+      "filter_id": "ambulance_station_missions",
+      "patient_specialization_ids": [
+        1
+      ],
+      "patient_specialization_captions": [
+        "Cirugía general"
+      ],
+      "patient_specializations": "Cirugía general"
+    },
+    "prerequisites": {
+      "main_building": 2,
+      "rescue_stations": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 742,
+    "additive_overlays": "",
+    "mission_categories": [
+      "ambulance"
+    ]
+  },
+  {
+    "id": "743",
+    "name": "Incendio en un mercadillo",
+    "place": "Mercado",
+    "place_array": [
+      "Mercado"
+    ],
+    "average_credits": 2500,
+    "generated_by": "",
+    "icons": [
+      "/images/fire_gruen.png",
+      "/images/fire_gelb.png",
+      "/images/fire_rot.png"
+    ],
+    "requirements": {
+      "battalion_chief_vehicles": 1,
+      "firetrucks": 2,
+      "police_cars": 2
+    },
+    "chances": {
+      "patient_transport": 20
+    },
+    "additional": {
+      "possible_patient": 2,
+      "filter_id": "firehouse_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [
+        4
+      ],
+      "patient_specialization_captions": [
+        "Traumatología"
+      ],
+      "patient_specializations": "Traumatología"
+    },
+    "prerequisites": {
+      "main_building": 0,
+      "rescue_stations": 1,
+      "police_stations": 2,
+      "fire_stations": 6
+    },
+    "overlay_index": null,
+    "base_mission_id": 743,
+    "additive_overlays": "",
+    "mission_categories": [
+      "fire"
+    ]
+  },
+  {
+    "id": "744",
+    "name": "Intoxicación por monóxido de carbono en una caravana",
+    "place": "",
+    "place_array": [],
+    "average_credits": null,
+    "generated_by": "",
+    "icons": [
+      "/images/medicalstore_gruen.png",
+      "/images/medicalstore_gelb.png",
+      "/images/medicalstore_rot.png"
+    ],
+    "requirements": {},
+    "chances": {
+      "patient_transport": 30,
+      "patient_critical_care": 5
+    },
+    "additional": {
+      "possible_patient": 2,
+      "possible_patient_min": 2,
+      "filter_id": "ambulance_station_missions",
+      "patient_allow_first_responder_chance": 50,
+      "patient_specialization_ids": [
+        1
+      ],
+      "patient_specialization_captions": [
+        "Cirugía general"
+      ],
+      "patient_specializations": "Cirugía general"
+    },
+    "prerequisites": {
+      "main_building": 2,
+      "rescue_stations": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 744,
+    "additive_overlays": "",
+    "mission_categories": [
+      "ambulance"
+    ]
+  },
+  {
+    "id": "745",
+    "name": "Mareo en una boda al aire libre",
+    "place": "",
+    "place_array": [],
+    "average_credits": null,
+    "generated_by": "",
+    "icons": [
+      "/images/medicalstore_gruen.png",
+      "/images/medicalstore_gelb.png",
+      "/images/medicalstore_rot.png"
+    ],
+    "requirements": {},
+    "chances": {
+      "patient_transport": 30,
+      "patient_critical_care": 20
+    },
+    "additional": {
+      "possible_patient": 2,
+      "possible_patient_min": 1,
+      "filter_id": "ambulance_station_missions",
+      "patient_specialization_ids": [
+        2
+      ],
+      "patient_specialization_captions": [
+        "Ginecología"
+      ],
+      "patient_specializations": "Ginecología"
+    },
+    "prerequisites": {
+      "main_building": 2,
+      "rescue_stations": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 745,
+    "additive_overlays": "",
+    "mission_categories": [
+      "ambulance"
     ]
   }
 ]
